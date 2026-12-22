@@ -1,6 +1,6 @@
-package com.igor.feed_api.domain.entities;
+package com.igor.feed_api.authorization.domain.entities;
 
-import com.igor.feed_api.domain.enums.UserRole;
+import com.igor.feed_api.authorization.domain.enums.UserRole;
 import jakarta.persistence.*;
 import lombok.Builder;
 import lombok.Getter;
