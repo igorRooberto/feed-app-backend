@@ -4,6 +4,7 @@ import com.igor.feed_api.shared.exception.custom.AccessDeniedException;
 import com.igor.feed_api.shared.exception.custom.UnauthorizedException;
 import com.igor.feed_api.shared.exception.response.ErrorResponse;
 import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
@@ -12,6 +13,7 @@ import java.time.Instant;
 import java.util.List;
 
 @RestControllerAdvice
+@Order(1)
 public class SecurityHandler {
 
     @ExceptionHandler(AccessDeniedException.class)
