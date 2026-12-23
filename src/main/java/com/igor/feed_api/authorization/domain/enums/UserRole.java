@@ -1,4 +1,4 @@
-package com.igor.feed_api.domain.enums;
+package com.igor.feed_api.authorization.domain.enums;
 
 public enum UserRole {
 
